@@ -104,17 +104,17 @@ Explore my project on automated reconciliation.
 \<img height="165" src="[https://github-readme-stats.vercel.app/api/top-langs/?username=anurag-works&layout=compact&theme=tokyonight&hide_border=true&cache_seconds=86400](https://github-readme-stats.vercel.app/api/top-langs/?username=anurag-works\&layout=compact\&theme=tokyonight\&hide_border=true\&cache_seconds=86400)" />
 \</p>
 
-\<p align="center">
-\<img src="[https://streak-stats.demolab.com?user=anurag-works&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=anurag-works\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+<img src="https://streak-stats.demolab.com?user=anurag-works&theme=tokyonight&hide_border=true](https://streak-stats.demolab.com?user=anurag-works\&theme=tokyonight\&hide_border=true" />
+</p>
 
 ---
 
-\<p align="center">
-\<i>Learning, building, and improving — one project at a time.\</i>
-\</p>
+<p align="center">
+<i>Learning, building, and improving — one project at a time.\</i>
+</p>
 
-\<p align="center">
-\<img src="[https://capsule-render.vercel.app/api?type=rect&color=0:1D4ED8,100:0F172A&height=70&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:1D4ED8,100:0F172A\&height=70\&section=footer)" width="100%" />
-\</p>
+<p align="center">
+<img src="https://capsule-render.vercel.app/api?type=rect&color=0:1D4ED8,100:0F172A&height=70&section=footer](https://capsule-render.vercel.app/api?type=rect\&color=0:1D4ED8,100:0F172A\&height=70\&section=footer" width="100%" />
+</p>
 
