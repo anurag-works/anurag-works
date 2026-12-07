@@ -122,7 +122,7 @@ Explore my project on automated reconciliation.
 </p>
 
 <p align="center">
-<img src="https://streak-stats.demolab.com?user=anurag-works&theme=tokyonight&hide_border=true" />
+<img src="https://streak-stats.demolab.com?user=anurag-works&theme=tokyonight&hide_border=true&v=2" />
 </p>
 
 ---
